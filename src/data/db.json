@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "john@gmail.com",
+      "password": "1234",
+      "name": "John Doe",
+      "phone": "9876543210",
+      "profilePic": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": 2,
+      "email": "sara@gmail.com",
+      "password": "1234",
+      "name": "Sara Smith",
+      "phone": "9998887777",
+      "profilePic": "https://i.pravatar.cc/150?img=2"
+    }
+  ]
+}
